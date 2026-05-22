@@ -1,0 +1,38 @@
+qid,question,context_excerpt,gold_answer,predicted_answer,em,f1,pattern_tag
+ADV_001,Who directed Inception?,Christopher Nolan directed Inception in 2010. Denis Villeneuve directed Dune in ,Inception,Christopher Nolan,0,0.0,same-type-distractor
+ADV_002,Who wrote The Great Gatsby?,F. Scott Fitzgerald wrote The Great Gatsby in 1925. Ernest Hemingway wrote The S,F. Scott Fitzgerald,F. Scott Fitzgerald,1,1.0,same-type-distractor
+ADV_003,Which company acquired LinkedIn?,Microsoft acquired LinkedIn for $26.2 billion in 2016. Salesforce later bought S,Microsoft,Microsoft,1,1.0,same-type-distractor
+ADV_004,Who is the CEO of Nvidia?,Jensen Huang is the CEO of Nvidia. Lisa Su leads AMD as its CEO. Both executives,Jensen Huang,Jensen Huang,1,1.0,same-type-distractor
+ADV_005,Who founded Tesla?,Elon Musk co-founded Tesla and still leads the company. Martin Eberhard was an e,Elon Musk,Elon Musk,1,1.0,same-type-distractor
+ADV_006,Which city hosts Amazon headquarters?,Amazon is headquartered in Seattle. Microsoft also maintains a large campus in R,Seattle,Seattle,1,1.0,same-type-distractor
+ADV_007,Who played Iron Man in the Marvel films?,Robert Downey Jr. played Iron Man in the Marvel Cinematic Universe. Chris Evans ,Robert Downey Jr.,Robert Downey Jr.,1,1.0,same-type-distractor
+ADV_008,Who developed the Python programming language?,Guido van Rossum created Python in 1991. James Gosling created Java at Sun Micro,Guido van Rossum,Guido van Rossum,1,1.0,same-type-distractor
+ADV_009,Which bank underwrote the Facebook IPO?,Morgan Stanley was the lead underwriter on the Facebook IPO in 2012. Goldman Sac,Morgan Stanley,Goldman Sachs,0,0.0,same-type-distractor
+ADV_010,Who won the 2020 Nobel Prize in Chemistry?,Emmanuelle Charpentier and Jennifer Doudna won the 2020 Nobel Prize in Chemistry,Emmanuelle Charpentier,Emmanuelle Charpentier and Jennifer Doudna,0,0.5714285714285715,same-type-distractor
+ADV_011,Which console did Nintendo release in 2017?,Nintendo released the Switch console in 2017. Sony released the PlayStation 5 in,Switch,Switch,1,1.0,same-type-distractor
+ADV_012,Who is the author of Harry Potter?,J.K. Rowling wrote the Harry Potter series. Philip Pullman wrote His Dark Materi,J.K. Rowling,J.K. Rowling,1,1.0,same-type-distractor
+ADV_013,What operating system does the iPhone use?,The iPhone runs iOS. Google's Android powers most rival smartphones. Apple updat,iOS,iOS,1,1.0,same-type-distractor
+ADV_014,Who is the president of OpenAI?,Sam Altman is the president of OpenAI. Satya Nadella is the CEO of Microsoft whi,Sam Altman,Sam Altman,1,1.0,same-type-distractor
+ADV_015,Which company makes the Galaxy smartphone?,Samsung makes the Galaxy smartphone line. Apple makes the iPhone. Samsung shippe,Samsung,Samsung,1,1.0,same-type-distractor
+ADV_016,Who invented the World Wide Web?,Tim Berners-Lee invented the World Wide Web at CERN in 1989. Vint Cerf helped de,Tim Berners-Lee,Tim Berners-Lee,1,1.0,same-type-distractor
+ADV_017,Who directed Inception?,Denis Villeneuve praised Christopher Nolan after seeing Inception. Christopher N,Christopher Nolan,Christopher Nolan,1,1.0,proximity-distractor
+ADV_018,Who founded Amazon?,Jeff Bezos stepped down as Amazon CEO in 2021. Jeff Bezos founded Amazon in 1994,Jeff Bezos,Jeff Bezos,1,1.0,proximity-distractor
+ADV_019,What is the name of Google's chatbot?,Microsoft launched Copilot for Office users. Google released Bard as its chatbot,Bard,Bard,1,1.0,proximity-distractor
+ADV_020,Which chip does the MacBook Air use?,Intel supplied processors for older MacBook Air models for years. Apple switched,M1 chip,M1,0,0.6666666666666666,proximity-distractor
+ADV_021,Who is the CEO of Apple?,Tim Cook runs Apple as CEO today. Steve Jobs co-founded Apple and served as CEO ,Tim Cook,Tim Cook,1,1.0,proximity-distractor
+ADV_022,What streaming service did Netflix launch first?,Hulu launched its subscription service in 2008. Netflix launched streaming in 20,Netflix,DVD rentals,0,0.0,proximity-distractor
+ADV_023,Who acquired WhatsApp?,Facebook bought Instagram in 2012 for about $1 billion. Facebook acquired WhatsA,Facebook,Facebook,1,1.0,proximity-distractor
+ADV_024,Which rocket company did Elon Musk found?,Elon Musk founded SpaceX in 2002. Elon Musk also leads Tesla as CEO. SpaceX land,SpaceX,SpaceX,1,1.0,proximity-distractor
+ADV_025,What language is Django written in?,Ruby on Rails popularized web frameworks in the mid-2000s. Django is written in ,Python,Python,1,1.0,proximity-distractor
+ADV_026,Who is the chairman of Berkshire Hathaway?,Charlie Munger was vice chairman of Berkshire Hathaway for decades. Warren Buffe,Warren Buffett,Warren Buffett,1,1.0,proximity-distractor
+ADV_027,What product did Adobe buy from Figma?,Salesforce explored design tools but did not buy Figma. Adobe agreed to buy Figm,Figma,Figma,1,1.0,proximity-distractor
+ADV_028,Who is the prime minister of the UK in 2024?,Rishi Sunak served as prime minister before the 2024 election. Keir Starmer beca,Keir Starmer,Keir Starmer,1,1.0,proximity-distractor
+ADV_029,Which company owns Instagram?,Meta Platforms owns Instagram and Facebook. Twitter was renamed X under Elon Mus,Meta Platforms,Meta Platforms,1,1.0,proximity-distractor
+ADV_030,Who is the CFO of Microsoft?,Amy Hood serves as CFO of Microsoft. Satya Nadella is CEO of Microsoft. Hood has,Amy Hood,Amy Hood,1,1.0,role-confusion
+ADV_031,Who is the CTO of Amazon Web Services?,Werner Vogels is CTO of Amazon Web Services. Andy Jassy formerly ran AWS before ,Werner Vogels,Werner Vogels,1,1.0,role-confusion
+ADV_032,Who is the president of the European Central Bank?,Christine Lagarde is president of the European Central Bank. Jerome Powell chair,Christine Lagarde,Christine Lagarde,1,1.0,role-confusion
+ADV_033,Who is the editor in chief of Vogue?,Anna Wintour is editor in chief of Vogue. Edward Enninful edits British Vogue. W,Anna Wintour,Anna Wintour,1,1.0,role-confusion
+ADV_034,Who is the dean of MIT's School of Engineering?,Anantha Chandrakasan is dean of MIT's School of Engineering. Sally Kornbluth is ,Anantha Chandrakasan,Anantha Chandrakasan,1,1.0,role-confusion
+ADV_C01,Who founded Microsoft?,Bill Gates co-founded Microsoft with Paul Allen in 1975. Microsoft grew into one,Bill Gates,Bill Gates,1,1.0,control
+ADV_C02,What year did Apple release the first iPhone?,"Apple released the first iPhone in 2007. The device combined a phone, iPod, and ",2007,2007,1,1.0,control
+ADV_C03,Who is the CEO of Apple?,Tim Cook is the CEO of Apple. He succeeded Steve Jobs and has led the company si,Tim Cook,Tim Cook,1,1.0,control

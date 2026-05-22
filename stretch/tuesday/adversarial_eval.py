@@ -23,10 +23,12 @@ def load_adversarial_set(path: str = "stretch/tuesday/adversarial_set.csv") -> p
 
     Verifies columns: qid, question, context, gold_answer, pattern_tag.
     """
-    # TODO: read the CSV at the given path
-    # TODO: verify all five required columns exist; raise a clear error if any are missing
-    # TODO: return the DataFrame
-    raise NotImplementedError("load_adversarial_set not implemented")
+    df = pd.read_csv(path)
+    required = {"qid", "question", "context", "gold_answer", "pattern_tag"}
+    missing = required - set(df.columns)
+    if missing:
+        raise ValueError(f"{path} is missing required columns: {missing}")
+    return df
 
 
 def evaluate_adversarial(qa, df: pd.DataFrame) -> dict:
@@ -40,11 +42,27 @@ def evaluate_adversarial(qa, df: pd.DataFrame) -> dict:
           "predictions": [ ... lab.evaluate_qa-shaped entries plus pattern_tag ... ],
         }
     """
-    # TODO: call lab.evaluate_qa for the aggregate metrics + predictions list
-    # TODO: enrich each prediction with its pattern_tag (lookup from df by qid)
-    # TODO: compute per-pattern aggregates (group by pattern_tag, mean em + f1, count)
-    # TODO: return the combined dict
-    raise NotImplementedError("evaluate_adversarial not implemented")
+    result = lab.evaluate_qa(qa, df)
+    tag_by_qid = df.set_index("qid")["pattern_tag"].to_dict()
+
+    enriched = []
+    for pred in result["predictions"]:
+        tag = tag_by_qid[pred["qid"]]
+        enriched.append({**pred, "pattern_tag": tag})
+    result["predictions"] = enriched
+
+    per_pattern: dict[str, dict] = {}
+    for tag in df["pattern_tag"].unique():
+        tag_preds = [p for p in enriched if p["pattern_tag"] == tag]
+        n = len(tag_preds)
+        per_pattern[tag] = {
+            "em": sum(p["em"] for p in tag_preds) / n,
+            "f1": sum(p["f1"] for p in tag_preds) / n,
+            "n": n,
+        }
+
+    result["per_pattern"] = per_pattern
+    return result
 
 
 def main() -> None:
